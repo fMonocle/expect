@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pedidos de comida casera para retirar, por WhatsApp." />
+  <title>Expect · Comida casera</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="store">
+      <h1 id="store-name">Expect</h1>
+      <p id="store-tagline" class="muted">Comida casera para retirar</p>
+    </header>
+
+    <section class="block" aria-labelledby="today-title">
+      <p class="label">Hoy</p>
+      <div id="today"></div>
+    </section>
+
+    <section class="block" aria-labelledby="next-title">
+      <p class="label" id="next-title">Próximos días</p>
+      <div id="next"></div>
+    </section>
+
+    <section class="block" aria-labelledby="pay-title">
+      <p class="label" id="pay-title">Cómo pagar</p>
+      <p class="text">Transferencia al alias:</p>
+      <div class="alias-row">
+        <code id="alias">—</code>
+        <button type="button" id="copy-alias" class="btn-small">Copiar</button>
+      </div>
+      <p class="text muted">Mandá el comprobante por WhatsApp para confirmar tu pedido.</p>
+    </section>
+
+    <section class="block" aria-labelledby="pickup-title">
+      <p class="label" id="pickup-title">Retiro</p>
+      <p class="text" id="pickup">—</p>
+      <p class="text muted" id="cutoff">—</p>
+    </section>
+
+    <footer class="footer">
+      <p class="muted small">Hecho con cariño. Precios y disponibilidad pueden cambiar.</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
